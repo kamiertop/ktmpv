@@ -6,8 +6,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: haruna\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-17 01:05+0000\n"
-"PO-Revision-Date: 2026-11-17 18:49+0300\n"
+"POT-Creation-Date: 2026-11-25 01:24+0000\n"
+"PO-Revision-Date: 2026-11-26 19:07+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
 "Language: tr\n"
@@ -1365,97 +1365,97 @@ msgctxt "@label:button put new line"
 msgid "New Line"
 msgstr "Yeni Satır"
 
-#: src/Playlist/playlistsortproxymodel.cpp:533
+#: src/Playlist/playlistsortproxymodel.cpp:527
 #, kde-format
 msgctxt "@title:group"
 msgid "No Genre"
 msgstr "Tür Yok"
 
-#: src/Playlist/playlistsortproxymodel.cpp:534
+#: src/Playlist/playlistsortproxymodel.cpp:528
 #, kde-format
 msgctxt "@title:group"
 msgid "No Album"
 msgstr "Albüm Yok"
 
-#: src/Playlist/playlistsortproxymodel.cpp:535
+#: src/Playlist/playlistsortproxymodel.cpp:529
 #, kde-format
 msgctxt "@title:group"
 msgid "No Artist"
 msgstr "Sanatçı Yok"
 
-#: src/Playlist/playlistsortproxymodel.cpp:536
+#: src/Playlist/playlistsortproxymodel.cpp:530
 #, kde-format
 msgctxt "@title:group"
 msgid "No Album Artist"
 msgstr "Albüm Sanatçısı Yok"
 
-#: src/Playlist/playlistsortproxymodel.cpp:537
+#: src/Playlist/playlistsortproxymodel.cpp:531
 #, kde-format
 msgctxt "@title:group"
 msgid "No Composer"
 msgstr "Besteci Yok"
 
-#: src/Playlist/playlistsortproxymodel.cpp:538
+#: src/Playlist/playlistsortproxymodel.cpp:532
 #, kde-format
 msgctxt "@title:group"
 msgid "No Lyricist"
 msgstr "Söz Yazarı Yok"
 
-#: src/Playlist/playlistsortproxymodel.cpp:539
+#: src/Playlist/playlistsortproxymodel.cpp:533
 #, kde-format
 msgctxt "@title:group"
 msgid "No Release Year"
 msgstr "Çıkış Yılı Yok"
 
-#: src/Playlist/playlistsortproxymodel.cpp:540
+#: src/Playlist/playlistsortproxymodel.cpp:534
 #, kde-format
 msgctxt "@title:group"
 msgid "Not a Video"
 msgstr "Video Değil"
 
-#: src/Playlist/playlistsortproxymodel.cpp:541
+#: src/Playlist/playlistsortproxymodel.cpp:535
 #, kde-format
 msgctxt "@title:group"
 msgid "No Audio Codec"
 msgstr "Ses Kodlayıcısı Yok"
 
-#: src/Playlist/playlistsortproxymodel.cpp:542
+#: src/Playlist/playlistsortproxymodel.cpp:536
 #, kde-format
 msgctxt "@title:group"
 msgid "No Video Codec"
 msgstr "Video Kodlayıcısı Yok"
 
-#: src/Playlist/playlistsortproxymodel.cpp:565
+#: src/Playlist/playlistsortproxymodel.cpp:559
 #, kde-format
 msgctxt "@title:group disc"
 msgid "Disc"
 msgstr "Disk"
 
-#: src/Playlist/playlistsortproxymodel.cpp:620
+#: src/Playlist/playlistsortproxymodel.cpp:614
 #, kde-format
 msgctxt "@title:group"
 msgid "Video File"
 msgstr "Video Dosyası"
 
-#: src/Playlist/playlistsortproxymodel.cpp:623
+#: src/Playlist/playlistsortproxymodel.cpp:617
 #, kde-format
 msgctxt "@title:group"
 msgid "Audio File"
 msgstr "Ses Dosyası"
 
-#: src/Playlist/playlistsortproxymodel.cpp:647
+#: src/Playlist/playlistsortproxymodel.cpp:641
 #, kde-format
 msgctxt "@title:group"
 msgid "Landscape"
 msgstr "Yatay"
 
-#: src/Playlist/playlistsortproxymodel.cpp:651
+#: src/Playlist/playlistsortproxymodel.cpp:645
 #, kde-format
 msgctxt "@title:group"
 msgid "Portrait"
 msgstr "Dikey"
 
-#: src/Playlist/playlistsortproxymodel.cpp:655
+#: src/Playlist/playlistsortproxymodel.cpp:649
 #, kde-format
 msgctxt "@title:group"
 msgid "Square"
@@ -1464,7 +1464,7 @@ msgstr "Kare"
 #: src/Playlist/PlaylistTabDelegate.qml:152
 msgctxt "@label:title name of default playlist tab"
 msgid "Default"
-msgstr "Öntanımlı"
+msgstr "Varsayılan"
 
 #: src/Playlist/PlaylistTabDelegate.qml:210
 msgctxt "@info:tooltip"
@@ -1941,7 +1941,7 @@ msgid ""
 "preferred language<br>- default track<br>- no track"
 msgstr ""
 "Parça seçim önceliği:<br>— yeğlenen parça kimliği<br>— yeğlenen dille "
-"eşleşen parça<br>— öntanımlı parça<br>— parça yok"
+"eşleşen parça<br>— varsayılan parça<br>— parça yok"
 
 #: src/Settings/AudioPage.qml:62
 msgctxt "@label:spinbox"
@@ -2009,7 +2009,7 @@ msgstr "Ön yükselteç (dB)"
 #: src/Settings/SubtitlesPage.qml:408 src/Settings/SubtitlesPage.qml:493
 msgctxt "@info:tooltip"
 msgid "Reset to default value"
-msgstr "Öntanımlı değere sıfırla"
+msgstr "Varsayılan değere sıfırla"
 
 #: src/Settings/AudioPage.qml:221
 msgctxt "@label:spinbox"
@@ -2115,7 +2115,7 @@ msgid ""
 "If fields are empty that means there is no config file/folder (e.g when "
 "using the default settings)."
 msgstr ""
-"Alanlar boşsa bir yapılandırma dosyası/klasörü yok demektir (öntanımlı "
+"Alanlar boşsa bir yapılandırma dosyası/klasörü yok demektir (varsayılan "
 "ayarlar kullanılır)."
 
 #: src/Settings/DebugPage.qml:82
@@ -2290,7 +2290,7 @@ msgstr "Alt bilgi stili"
 #: src/Settings/GeneralPage.qml:126
 msgctxt "@item:listbox the footer style"
 msgid "Default"
-msgstr "Öntanımlı"
+msgstr "Varsayılan"
 
 #: src/Settings/GeneralPage.qml:132
 msgctxt "@item:listbox the footer style"
@@ -2465,7 +2465,7 @@ msgstr "Grafik arabirim stili"
 #: src/Settings/GeneralPage.qml:462
 msgctxt "@item:listbox default GUI style"
 msgid "Default"
-msgstr "Öntanımlı"
+msgstr "Varsayılan"
 
 #: src/Settings/MousePage.qml:51
 msgctxt "@label represents a mouse double click, for example `Right x2`"
@@ -2845,7 +2845,7 @@ msgstr "Özel"
 #: src/Settings/PlaybackPage.qml:432
 msgctxt "@item:listbox the default youtube-dl format selection"
 msgid "Default"
-msgstr "Öntanımlı"
+msgstr "Varsayılan"
 
 #: src/Settings/PlaybackPage.qml:447
 msgctxt "@info:tooltip format selection setting"
@@ -2875,7 +2875,7 @@ msgstr "Oynatma listesi stili"
 #: src/Settings/PlaylistPage.qml:71
 msgctxt "@item:listbox the style of the playlist"
 msgid "Default"
-msgstr "Öntanımlı"
+msgstr "Varsayılan"
 
 #: src/Settings/PlaylistPage.qml:77
 msgctxt "@item:listbox the style of the playlist"
@@ -3168,7 +3168,7 @@ msgstr "Arka plan kutusu"
 #: src/Settings/VideoPage.qml:30
 msgctxt "@label:listbox"
 msgid "Default cover"
-msgstr "Öntanımlı kapak"
+msgstr "Varsayılan kapak"
 
 #: src/Settings/VideoPage.qml:39
 msgctxt "placeholder text"
@@ -3235,7 +3235,7 @@ msgid ""
 msgstr ""
 "Ekran görüntülerini kaydetmek için kullanılan dosya adı şablonunu belirtin. "
 "Şablon, dosya uzantısı olmadan dosya adını belirtir ve ekran görüntüsü "
-"alınırken değiştirilecek olan biçim belirteçlerini içerebilir. Öntanımlı "
+"alınırken değiştirilecek olan biçim belirteçlerini içerebilir. Varsayılan "
 "olarak şablon “%F-%n”dir.<br>Şablon, ekran görüntülerinin kaydedileceği "
 "dizin konumunu belirtmek için göreceli veya mutlak bir yolla başlayabilir."
 "<br>Son ekran görüntüsü dosya adı hâlihazırda var olan bir dosyayı "
@@ -3249,21 +3249,21 @@ msgstr ""
 "%f</strong> Şu anda oynatılan videonun dosya adı.<br><li><strong>%F</strong> "
 "%f ile aynı; ancak dosya uzantısı olmadan.<br><li><strong>%x</strong> Şu "
 "anda oynatılan videonun dizin yolu. Video dosya sisteminde (http:// "
-"URL’leri) değilse bu boş bir diziye genişletilir.<br><li><strong>%X{fallback}"
-"</strong> %x ile aynı; ancak video dosyası dosya sisteminde değilse geri "
-"dönüş dizisini {…} içine döndürün.<br><li><strong>%p</strong> Geçerli "
-"oynatma süresi. Sonuç, “SS:DD:SS” biçiminde bir dizidir.<br><li><strong>%P</"
-"strong> %p ile benzerdir; ancak oynatma süresi milisaniye türünden “SS:DD:SS."
-"mmm” olarak uzatılmıştır.<br><li><strong>%wX</strong> X biçim dizisini "
-"kullanarak geçerli oynatma süresini belirtin.<br><br>Geçerli biçim "
-"belirteçleri:<br><br><ul><li><strong>%wH</strong> saat (0–2 rakamla "
-"doldurulmuş)</li><li><strong>%wh</strong> saat (dolgusuz)</li><li><strong>"
-"%wM</strong> dakika (00–59)</li><li><strong>%wm</strong> toplam dakika (%wM "
-"aksine saatleri içerir)</li><li><strong>%wS</strong> saniye (00–59)</"
-"li><li><strong>%ws</strong> toplam saniye (saatleri ve dakikaları içerir)</"
-"li><li><strong>%wf</strong> %ws gibi; ancak, kayan noktalı değer</"
-"li><li><strong>%wT</strong> milisaniye (000–999)</li><li><strong>%%</strong> "
-"% karakteriyle değiştirilir.</li></ul><br>"
+"URL’leri) değilse bu boş bir dizgeye genişletilir.<br><li><strong>"
+"%X{fallback}</strong> %x ile aynı; ancak video dosyası dosya sisteminde "
+"değilse geri dönüş dizgesini {…} içine döndürün.<br><li><strong>%p</strong> "
+"Geçerli oynatma süresi. Sonuç, “SS:DD:SS” biçiminde bir dizgedir."
+"<br><li><strong>%P</strong> %p ile benzerdir; ancak oynatma süresi "
+"milisaniye türünden “SS:DD:SS.mmm” olarak uzatılmıştır.<br><li><strong>%wX</"
+"strong> X biçim dizgesini kullanarak geçerli oynatma süresini belirtin."
+"<br><br>Geçerli biçim belirteçleri:<br><br><ul><li><strong>%wH</strong> saat "
+"(0–2 rakamla doldurulmuş)</li><li><strong>%wh</strong> saat (dolgusuz)</"
+"li><li><strong>%wM</strong> dakika (00–59)</li><li><strong>%wm</strong> "
+"toplam dakika (%wM aksine saatleri içerir)</li><li><strong>%wS</strong> "
+"saniye (00–59)</li><li><strong>%ws</strong> toplam saniye (saatleri ve "
+"dakikaları içerir)</li><li><strong>%wf</strong> %ws gibi; ancak, kayan "
+"noktalı değer</li><li><strong>%wT</strong> milisaniye (000–999)</"
+"li><li><strong>%%</strong> % karakteriyle değiştirilir.</li></ul><br>"
 
 #: src/Settings/VideoPage.qml:200
 msgctxt "@title"
