@@ -22,7 +22,7 @@ ktmpv 是 [KDE Haruna](https://invent.kde.org/multimedia/haruna) 的分支，使
 在 Fedora 45 上，可以用下面的命令安装下载的包。
 
 ```bash
-sudo dnf install ./ktmpv-0.1.4-1.fc45.x86_64.rpm
+sudo dnf install ./ktmpv-0.1.5-1.fc45.x86_64.rpm
 ```
 
 DNF 会安装运行依赖。应用菜单中的名称是 **ktmpv**，也可以用 `ktmpv` 启动。更新时下载新版本的 RPM 并用同一条安装命令，卸载用 `sudo dnf remove ktmpv`。
@@ -69,13 +69,13 @@ desktop-file-install \
 - 正式发布前，同步更新 [RPM spec](packaging/ktmpv.spec) 的 `Version` 和最新 `%changelog` 条目、CMake 项目版本，以及 AppStream 最新发布条目的版本，然后提交。
 - 发布脚本读取当前提交中的版本号。校验通过后才创建本地注释标签。加 `--check` 可单独校验。
 
-以下以发布 `0.1.4` 为例。
+以下以发布 `0.1.5` 为例。
 
 ```bash
-python3 scripts/release-tag.py --check 0.1.4
-python3 scripts/release-tag.py 0.1.4
+python3 scripts/release-tag.py --check 0.1.5
+python3 scripts/release-tag.py 0.1.5
 git push origin master
-git push origin refs/tags/ktmpv-v0.1.4
+git push origin refs/tags/ktmpv-v0.1.5
 ```
 
 推送 `ktmpv-v` 标签会触发打包。打包和启动检查通过后，工作流会发布 RPM 和 `SHA256SUMS` 到 Releases。
